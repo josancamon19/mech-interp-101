@@ -1,0 +1,15 @@
+[project]
+name = "mech-interp-101"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "circuitsvis>=1.43.3",
+    "eindex>=0.1.0",
+    "ipython>=9.7.0",
+    "transformer-lens>=2.16.1",
+]
+
+[tool.setuptools]
+packages = ["src"]
